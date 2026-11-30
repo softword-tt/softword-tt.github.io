@@ -54,7 +54,8 @@ table {
 }
 
 #main {
-  width: 54em;
+  width: calc(100% - 2rem);
+  max-width: 54em;
   margin: 0px auto;
   position: relative;
   min-height: 100vh;
@@ -93,7 +94,8 @@ h1 {
 }
 
 #intro-text {
-  width: 40em;
+  flex: 1;
+  min-width: 0;
   float: left;
 }
 
@@ -104,6 +106,7 @@ h1 {
   float: left;
   overflow: hidden;
   border-radius: 1em;
+  flex: 0 0 12em;
 }
 
 #intro-image img {
@@ -336,6 +339,56 @@ h3 a:hover {
   position: absolute;
   bottom: 0;
   line-height: 2.5em;
+}
+
+@media (max-width: 700px) {
+  #intro {
+    padding-top: 2em;
+    flex-direction: column;
+  }
+
+  #intro-image {
+    margin: 1.5em 0 0;
+  }
+
+  .button {
+    float: none;
+    font-size: 1.25em;
+    margin-right: 0.8em;
+  }
+
+  .thumbnail,
+  .project-description {
+    float: none;
+    width: 100%;
+  }
+
+  .thumbnail {
+    display: block;
+    max-width: 12em;
+    margin-bottom: 0.5em;
+  }
+
+  .edu-item > div {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+
+  .edu-item > div > div {
+    height: auto !important;
+    width: 100%;
+  }
+
+  .edu-item img {
+    max-width: 6em;
+  }
+
+  #footer {
+    position: static;
+    flex-wrap: wrap;
+    line-height: 1.5em;
+    padding-bottom: 1.5em;
+  }
 }
 
 /**************************************************/
