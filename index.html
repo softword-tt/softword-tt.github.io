@@ -39,12 +39,9 @@
         <div id="intro-text">
           <h1>Ciyu Ruan | 阮慈棫</h1>
           <p>
-            Hi there! I recently graduated from <a href="https://www.sigs.tsinghua.edu.cn/en/">Tsinghua University</a> with a Master’s degree.
-            <!-- My current research focuses on the intersection of computer vision for perception and scene understanding, and mobile computing to support efficient, scalable, resource-aware deployment of autonomous systems. Recently, I have also become interested in combining large language models with visual understanding techniques. -->
-             <!-- My research lies at the intersection of <i>computer vision</i> and <i>mobile computing</i>,  -->
-             My research focuses on robust and efficient perception from multimodal sensory information. I study how learning systems represent, integrate, and selectively process heterogeneous observations for spatial understanding and robotic applications, especially when sensing is unreliable or computational resources are constrained.
-             <!-- Recently, I have been exploring how to accelerate scene understanding in <i>large language models</i> for more efficient perception. <br> <br> 
-             🎓 I am seeking a Ph.D. position for Fall 2026 and would be happy to <a href="mailto:rcy23@mails.tsinghua.edu.cn">connect</a> regarding potential opportunities. -->
+            Hi there! I recently graduated from <a href="https://www.sigs.tsinghua.edu.cn/en/">Tsinghua University</a> with a Master's degree. My research focuses on <strong>robust and efficient multimodal perception</strong>. I am interested in how intelligent systems represent, integrate, and selectively process sensory information for <strong>spatial understanding and robotic applications</strong>, particularly under sensing and computational constraints.
+            <br><br>
+            Recently, I have also been exploring <strong>biological neural computation</strong> through connectome-based modeling and spiking neural networks.
             <div id="more-bio" style="display: None">
               <br>
               <p>I recently graduated with a Master’s degree in Data Science and Information Technology at the <a href="https://www.sigs.tsinghua.edu.cn/en/7544/list.htm">Institute of Data and Information</a>, <a href="https://www.sigs.tsinghua.edu.cn/en/">Tsinghua University SIGS</a>. 
@@ -70,17 +67,23 @@
       </div>
 
       <div id="filters" class="button-group">
-        <!-- <button class="button" data-filter="*">Show All</button> -->
-        <!-- <button class="button" data-filter=".highlight">Highlights</button> -->
         <button class="button is-checked" data-filter=".publication">Research</button>
-        <!-- <button class="button" data-filter=".talk">Experience</button> -->
-        <button class="button" data-filter=".misc">Honors</button>
-        <button class="button" data-filter=".award">Awards</button>
+        <button class="button" data-filter=".experience">Experience</button>
+        <button class="button" data-filter=".misc, .award">Honors</button>
         <button class="button" data-filter=".hobby">Hobbies</button>
-
       </div>
 
       <div class="grid">
+
+        <div class="list-item publication connectome-project" data-category="publication">
+          <div class="thumbnail"><img src="images/connectome.png" alt="FlyWire fruit fly connectome visualization"></div>
+          <div class="project-description">
+            <h3>Connectome-Based Whole-Brain Spiking Neural Network Modeling in Drosophila</h3>
+            <p>Research Intern at ZeQome AG<br><i>Ongoing Research, 2026 – Present</i></p>
+            <p class="project-summary">Building and simulating a connectome-based spiking neural network with over 139,000 neurons to investigate biological neural dynamics and information processing.</p>
+          </div>
+        </div>
+
 
                <div id="main-highlights">
 
@@ -93,11 +96,12 @@
                 </video> -->
               </a>
               <div class="project-description">
-                <h3><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Guo_x2-Fusion_Cross-Modality_and_Cross-Dimension_Flow_Estimation_in_Event_Edge_Space_CVPR_2026_paper.html">x^2-Fusion: Cross-Modality and Cross-Dimension Flow Estimation in Event Edge Space</a></h3>
+                <h3><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Guo_x2-Fusion_Cross-Modality_and_Cross-Dimension_Flow_Estimation_in_Event_Edge_Space_CVPR_2026_paper.html">x²-Fusion: Cross-Modality and Cross-Dimension Flow Estimation in Event Edge Space</a></h3>
+                <p class="project-summary">Combining event-based sensory information across modalities and dimensions to estimate motion.</p>
                 <p>
                   Ruishan Guo*, <strong>Ciyu Ruan*</strong>, Haoyang Wang*, Zihang Gong, Jingao Xu, Xinlei Chen†
                   <br>
-                  <i>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026  </i><br>
+                  <i>CVPR 2026</i><br>
                   <a href="pdf/x2fusion.pdf">Paper</a>
                   <!-- <a href="https://github.com/softword-tt/PRE-Mamba">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
                   <a href="https://huggingface.co/datasets/Rshnn/EventRain-27K">Dataset</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
@@ -112,10 +116,11 @@
               </a>
               <div class="project-description">
                 <h3><a href="https://arxiv.org/abs/2605.19506">EventPrune: Cascaded Event-Assisted Token Pruning for Efficient First-Person Dynamic Spatial Reasoning</a></h3>
+                <p class="project-summary">Using event-camera cues to select visual tokens for more efficient spatial reasoning in dynamic first-person scenes.</p>
                 <p>
                   Pengtao Ma*, Ziliang Zhou*, <strong>Ciyu Ruan</strong>, Haoyang Wang, Kaiyuan Li, Zihang Gong, Wenhua Ding, Chen Gao, Jingao Xu, Xinlei Chen
                   <br>
-                  <i>Conference on Neural Information Processing Systems (NeurIPS) 2026</i><br>
+                  <i>NeurIPS 2026</i><br>
                   <a href="https://arxiv.org/abs/2605.19506">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
                   <a href="https://github.com/Ma-Potter/EventPrune">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
                   <a href="https://huggingface.co/datasets/Ma-Potter/ESR-Real">Dataset</a>
@@ -134,10 +139,11 @@
               </a>
               <div class="project-description">
                 <h3><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Ruan_PRE-Mamba_A_4D_State_Space_Model_for_Ultra-High-Frequent_Event_Camera_ICCV_2025_paper.html">PRE-Mamba: A 4D State Space Model for Ultra-High-Frequent Event Camera Deraining</a></h3>
+                <p class="project-summary">Removing rain interference from high-frequency event-camera data to support more reliable visual perception.</p>
                 <p>
                   <strong>Ciyu Ruan*</strong>, Ruishan Guo*, Zihang Gong, Jingao Xu, Wenhan Yang, Xinlei Chen†
                   <br>
-                  <i>International Conference on Computer Vision (ICCV) 2025  </i><br>
+                  <i>ICCV 2025</i><br>
                   <a href="pdf/pre-mamba.pdf">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
                   <a href="https://github.com/softword-tt/PRE-Mamba">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
                   <a href="https://huggingface.co/datasets/Rshnn/EventRain-27K">Dataset</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
@@ -152,6 +158,7 @@
               </a>
               <div class="project-description">
                 <h3><a href="https://arxiv.org/abs/2505.05391">EDmamba: Rethinking Efficient Event Denoising with Spatiotemporal Decoupled SSMs</a></h3>
+                <p class="project-summary">Denoising event-camera data with state space models that separate spatial and temporal processing.</p>
                 <p>              
                   <strong>Ciyu Ruan*</strong>,Zihang Gong*, Ruishan Guo, Jingao Xu, Xinlei Chen†<br>
                   <i>Preprint 2025</i><br>
@@ -166,9 +173,10 @@
               </a>
               <div class="project-description">
                 <h3><a href="https://dl.acm.org/doi/10.1145/3636534.3690699">Foes or Friends: Embracing Ground Effect for Edge Detection on Lightweight Drones</a></h3>
+                <p class="project-summary">Using ground-effect aerodynamic cues to detect edges with lightweight drones.</p>
                 <p>
                   Chenyu Zhao*, <strong>Ciyu Ruan*</strong>, Jingao Xu†, Haoyang Wang, Shengbo Wang, Jirong Zha, Jiaqi Li, Zheng Yang, Yunhao Liu, Xiao-Ping Zhang, Xinlei Chen†<br>
-                    <i>ACM 30th Annual International Conference on Mobile Computing and Networking (ACM MobiCom) 2024</i><br>
+                    <i>MobiCom 2024</i><br>
                     <!-- <font color="49bf9"><i>&#9733; Best Paper Award, HRI &#9733;</i></font><br> -->
                     <!-- <a href="https://generative-expressive-motion.github.io/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp; -->
                     <a href="pdf/airtouch.pdf">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
@@ -184,9 +192,10 @@
               </a>
               <div class="project-description">
                 <h3><a href="https://ieeexplore.ieee.org/document/10160842">GraspNeRF: Multiview-based 6-DoF Grasp Detection for Transparent and Specular Objects Using Generalizable NeRF</a></h3>
+                <p class="project-summary">Combining multiple views with neural scene representations to detect robotic grasps for transparent and reflective objects.</p>
                 <p>
                   Qiyu Dai*, Yan Zhu*, Yiran Geng, <strong>Ciyu Ruan</strong>, Jiazhao Zhang, He Wang†<br>
-                    <i>IEEE International Conference on Robotics and Automation (ICRA) 2023</i><br>
+                    <i>ICRA 2023</i><br>
                     <!-- <font color="49bf9"><i>&#9733; Oral Presentation, ICML &#9733;</i></font><br> -->
                     <a href="pdf/graspnerf.pdf">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
                     <a href="https://pku-epic.github.io/GraspNeRF/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
@@ -212,11 +221,12 @@
                 </video> -->
               </a>
               <div class="project-description">
-                <h3><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Guo_x2-Fusion_Cross-Modality_and_Cross-Dimension_Flow_Estimation_in_Event_Edge_Space_CVPR_2026_paper.html">x^2-Fusion: Cross-Modality and Cross-Dimension Flow Estimation in Event Edge Space</a></h3>
+                <h3><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Guo_x2-Fusion_Cross-Modality_and_Cross-Dimension_Flow_Estimation_in_Event_Edge_Space_CVPR_2026_paper.html">x²-Fusion: Cross-Modality and Cross-Dimension Flow Estimation in Event Edge Space</a></h3>
+                <p class="project-summary">Combining event-based sensory information across modalities and dimensions to estimate motion.</p>
                 <p>
                   Ruishan Guo*, <strong>Ciyu Ruan*</strong>, Haoyang Wang*, Zihang Gong, Jingao Xu, Xinlei Chen†
                   <br>
-                  <i>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026  </i><br>
+                  <i>CVPR 2026</i><br>
                   <a href="pdf/x2fusion.pdf">Paper</a>
                   <!-- <a href="https://github.com/softword-tt/PRE-Mamba">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
                   <a href="https://huggingface.co/datasets/Rshnn/EventRain-27K">Dataset</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
@@ -232,10 +242,11 @@
               </a>
               <div class="project-description">
                 <h3><a href="https://arxiv.org/abs/2605.19506">EventPrune: Cascaded Event-Assisted Token Pruning for Efficient First-Person Dynamic Spatial Reasoning</a></h3>
+                <p class="project-summary">Using event-camera cues to select visual tokens for more efficient spatial reasoning in dynamic first-person scenes.</p>
                 <p>
                   Pengtao Ma*, Ziliang Zhou*, <strong>Ciyu Ruan</strong>, Haoyang Wang, Kaiyuan Li, Zihang Gong, Wenhua Ding, Chen Gao, Jingao Xu, Xinlei Chen
                   <br>
-                  <i>Conference on Neural Information Processing Systems (NeurIPS) 2026</i><br>
+                  <i>NeurIPS 2026</i><br>
                   <a href="https://arxiv.org/abs/2605.19506">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
                   <a href="https://github.com/Ma-Potter/EventPrune">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
                   <a href="https://huggingface.co/datasets/Ma-Potter/ESR-Real">Dataset</a>
@@ -251,9 +262,10 @@
             </a>
             <div class="project-description">
               <h3><a href="https://arxiv.org/abs/2503.22943">Event Camera Meets Resource-Aware Mobile Computing: Abstraction, Algorithm, Acceleration, Application</a></h3>
+                <p class="project-summary">A survey of event-camera sensing and algorithms for resource-aware mobile computing.</p>
               <p>              
                 Haoyang Wang, Ruishan Guo, Pengtao Ma, <strong>Ciyu Ruan</strong>, Xinyu Luo, Wenhua Ding, Tianyang Zhong, Jingao Xu, Yunhao Liu, Xinlei Chen†<br>
-                <i>ACM Computing Surveys 2025</i><br>
+                <i>ACM CSUR 2025</i><br>
                   <a href="pdf/event_survey.pdf">Paper</a>
             </div>
           </div>
@@ -264,6 +276,7 @@
             </a>
             <div class="project-description">
               <h3><a href="https://arxiv.org/abs/2505.05391">EDmamba: Rethinking Efficient Event Denoising with Spatiotemporal Decoupled SSMs</a></h3>
+                <p class="project-summary">Denoising event-camera data with state space models that separate spatial and temporal processing.</p>
               <p>              
                 <strong>Ciyu Ruan*</strong>, Zihang Gong*, Ruishan Guo, Jingao Xu, Xinlei Chen†<br>
                 <i>Preprint 2025</i><br>
@@ -281,10 +294,11 @@
             </a>
             <div class="project-description">
               <h3><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Ruan_PRE-Mamba_A_4D_State_Space_Model_for_Ultra-High-Frequent_Event_Camera_ICCV_2025_paper.html">PRE-Mamba: A 4D State Space Model for Ultra-High-Frequent Event Camera Deraining</a></h3>
+                <p class="project-summary">Removing rain interference from high-frequency event-camera data to support more reliable visual perception.</p>
               <p>
                 <strong>Ciyu Ruan*</strong>, Ruishan Guo*, Zihang Gong, Jingao Xu, Wenhan Yang, Xinlei Chen†
                 <br>
-                <i>International Conference on Computer Vision (ICCV) 2025  </i><br>
+                <i>ICCV 2025</i><br>
                 <a href="pdf/pre-mamba.pdf">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
                 <a href="https://github.com/softword-tt/PRE-Mamba">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
                 <a href="https://huggingface.co/datasets/Rshnn/EventRain-27K">Dataset</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
@@ -300,9 +314,10 @@
             </a>
             <div class="project-description">
               <h3><a href="https://dl.acm.org/doi/10.1145/3636534.3690699">Foes or Friends: Embracing Ground Effect for Edge Detection on Lightweight Drones</a></h3>
+                <p class="project-summary">Using ground-effect aerodynamic cues to detect edges with lightweight drones.</p>
               <p>
                 Chenyu Zhao*, <strong>Ciyu Ruan*</strong>, Jingao Xu†, Haoyang Wang, Shengbo Wang, Jirong Zha, Jiaqi Li, Zheng Yang, Yunhao Liu, Xiao-Ping Zhang, Xinlei Chen†<br>
-                  <i>ACM 30th Annual International Conference on Mobile Computing and Networking (ACM MobiCom) 2024</i><br>
+                  <i>MobiCom 2024</i><br>
                   <!-- <font color="49bf9"><i>&#9733; Best Paper Award, HRI &#9733;</i></font><br> -->
                   <!-- <a href="https://generative-expressive-motion.github.io/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp; -->
                   <a href="pdf/airtouch.pdf">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
@@ -318,9 +333,10 @@
             </a>
             <div class="project-description">
               <h3><a href="https://dl.acm.org/doi/abs/10.1145/3636534.3694737">Distill Drops into Data: Event-based Rain-Background Decomposition Network</a></h3>
+                <p class="project-summary">Separating rain from background information in event-camera recordings.</p>
               <p>              
                 <strong>Ciyu Ruan*</strong>, Chenyu Zhao*, Chenxin Liang, Xinyu Luo, Jingao Xu, Xinlei Chen†<br>
-                <i>International Workshop on Physics Embedded AI Solutions in Mobile Computing (PICASSO) 2024</i><br>
+                <i>PICASSO 2024</i><br>
                   <a href="pdf/distill-net.pdf">Paper</a>
             </div>
           </div>
@@ -332,9 +348,10 @@
             </a>
             <div class="project-description">
               <h3><a href="https://dl.acm.org/doi/abs/10.1145/3636534.3694721">EventTracker: 3D Localization and Tracking of High-Speed Object with Event and Depth Fusion</a></h3>
+                <p class="project-summary">Combining event and depth sensing to localize and track fast-moving objects in 3D.</p>
               <p>              
                 Xinyu Luo, Haoyang Wang, <strong>Ciyu Ruan</strong>, Chenxin Liang, Jingao Xu, Xinlei Chen†<br>
-                <i>International Workshop on Physics Embedded AI Solutions in Mobile Computing (PICASSO) 2024</i><br>
+                <i>PICASSO 2024</i><br>
                   <a href="pdf/EventTracker.pdf">Paper</a>
             </div>
           </div>
@@ -345,9 +362,10 @@
             </a>
             <div class="project-description">
               <h3><a href="https://ieeexplore.ieee.org/document/10160842">GraspNeRF: Multiview-based 6-DoF Grasp Detection for Transparent and Specular Objects Using Generalizable NeRF</a></h3>
+                <p class="project-summary">Combining multiple views with neural scene representations to detect robotic grasps for transparent and reflective objects.</p>
               <p>
                 Qiyu Dai*, Yan Zhu*, Yiran Geng, <strong>Ciyu Ruan</strong>, Jiazhao Zhang, He Wang†<br>
-                   <i>IEEE International Conference on Robotics and Automation (ICRA) 2023</i><br>
+                   <i>ICRA 2023</i><br>
                   <!-- <font color="49bf9"><i>&#9733; Oral Presentation, ICML &#9733;</i></font><br> -->
                   <a href="pdf/graspnerf.pdf">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
                   <a href="https://pku-epic.github.io/GraspNeRF/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
@@ -367,134 +385,112 @@
 
 
 
-        <!-- Talks -->
-        <!-- <div class="list-item talk description" data-category="talk">
-          Some of my slides can be found <a href="https://slides.com/andyzeng">here</a>
-        </div> -->
-        <div class="edu-list">
-        <div class="list-item talk edu-item" data-category="talk">
-          <div style="display:flex; align-items:center; padding:4px 20px;">
-            <div style="flex:0 0 20%;">
-              <img src="images/thu_logo.png" width="80%">
-            </div>
-            <div style="flex:1; height:140px; display:flex; flex-direction:column; justify-content:center;line-height:1.6em;"> <!-- 行距设置在这里 -->
-              <p><b>Tsinghua University</b>, China</p>
-              <p>Sept. 2023 – Jun. 2026</p>
-              <p>M.Sc. in Data Science and Information Technology</p>
-              <p>Institute of Data and Information, Tsinghua Shenzhen International Graduate School</p>
-              <p>Advisor: <a href="https://chen-xinlei.com/">Prof. Xinlei Chen</a></p>
-            </div>
-          </div>
+        <div class="list-item experience experience-current" data-category="experience">
+          <h3>ZeQome AG</h3>
+          <p>Research Intern</p>
+          <p class="experience-date">2026 – Present</p>
         </div>
-
-        <div class="list-item talk edu-item" data-category="talk">
-          <div style="display:flex; align-items:center; padding:4px 20px;">
-            <div style="flex:0 0 20%;">
-              <img src="images/pku_logo.png" width="80%">
-            </div>
-            <div style="flex:1; height:140px; display:flex; flex-direction:column; justify-content:center;line-height:1.6em;"> <!-- 行距设置在这里 -->
-              <p><b>Peking University</b>, China</p>
-              <p>Jun. 2022 – Sept. 2022</p>
-              <p>Summer Research Intern in Embodied Perception and InteraCtion (EPIC) Lab</p>
-              <p>Advisor: <a href="https://hughw19.github.io/">Prof. He Wang</a></p>
-            </div>
-          </div>
+        <div class="list-item experience" data-category="experience">
+          <h3>Autel Robotics</h3>
+          <p>Robotics Intern</p>
+          <p class="experience-date">2026</p>
         </div>
-
-        <div class="list-item talk edu-item" data-category="talk">
-          <div style="display:flex; align-items:center; padding:4px 20px;">
-            <div style="flex:0 0 20%;">
-              <img src="images/nudt_logo.png" width="80%">
-            </div>
-            <div style="flex:1; height:140px; display:flex; flex-direction:column; justify-content:center;line-height:1.6em;"><!-- 行距设置在这里 -->
-              <p><b>National University of Defense Technology</b>, China</p>
-              <p>Sept. 2019 – Jun. 2023</p>
-              <p>Bachelor’s Student in Automation, Robotics Engineering Track</p>
-              <p>College of Intelligence Science and Technology</p>
-              <p>Advisor: <a href="https://scholar.google.cz/citations?user=WX3asHEAAAAJ&hl=en&oi=ao">Prof. Xiangke Wang</a></p>
-            </div>
-          </div>
+        <div class="list-item experience" data-category="experience">
+          <h3>Tsinghua University</h3>
+          <p>M.Sc.</p>
+          <p class="experience-date">2023 – 2026</p>
         </div>
+        <div class="list-item experience" data-category="experience">
+          <h3>Peking University</h3>
+          <p>Research Intern</p>
+          <p class="experience-date">2022</p>
+        </div>
+        <div class="list-item experience experience-last" data-category="experience">
+          <h3>National University of Defense Technology</h3>
+          <p>B.Eng.</p>
+          <p class="experience-date">2019 – 2023</p>
         </div>
 
         <!-- Misc -->
 
      <!-- Awards & Honors -->
         <div class="honor-list">
-              <div class="list-item misc" data-category="misc">
+          <div class="list-item misc" data-category="misc">
+            <p class="date">2026</p>
+            Outstanding Graduate <span class="inst">Tsinghua University</span>
+          </div>
+
+          <div class="list-item misc" data-category="misc">
+            <p class="date">2025</p>
+            Second-class Overall Excellence Scholarship <span class="inst">Tsinghua University</span>
+          </div>
+
+          <div class="list-item misc" data-category="misc">
                 <p class="date">2024</p>
                 Second-class Overall Excellence Scholarship <span class="inst">Tsinghua University</span>
               </div>
 
-              <div class="list-item misc" data-category="misc">
-                <p class="date">2023</p>
-                Excellent Graduate <span class="inst">Hunan Province</span>
-              </div>
-
-              <div class="list-item misc" data-category="misc">
-                <p class="date">2021</p>
-                National Scholarship <span class="inst">Ministry of Education of the People’s Republic of China</span>
-              </div>
-
-              <div class="list-item misc" data-category="misc">
-                <p class="date">2021</p>
-                China Aerospace Science and Technology Corporation Scholarship <span class="inst">CASC</span>
-              </div>
-
-              <div class="list-item misc" data-category="misc">
-                <p class="date">2021</p>
-                Press Publicity Advanced Individual <span class="inst">National University of Defense Technology</span>
-              </div>
-
-              <div class="list-item misc" data-category="misc">
-                <p class="date">2020</p>
-                National Encouragement Scholarship <span class="inst">Ministry of Education of the People’s Republic of China</span>
-              </div>
-
-              <div class="list-item misc" data-category="misc">
-                <p class="date">2020</p>
-                School Model Student of Academic Records <span class="inst">National University of Defense Technology</span>
-              </div>
-        </div>
-
-        <div class="award-list">
-            <!-- Awards -->
-            <div class="list-item award" data-category="award">
+          <div class="list-item award" data-category="award">
               <p class="date">2024</p>
               1st Prize, International Workshop on Learning and Information Theory (WOLIT'24) <span class="rank">Ranking: 1/20</span>
             </div>
 
-            <div class="list-item award" data-category="award">
-              <p class="date">2024</p>
-              3rd Prize, 2024 Tsinghua TBSI Retreat Poster Contest <span class="rank">Ranking: 4/18</span>
-            </div>
-
-            <div class="list-item award" data-category="award">
+          <div class="list-item award" data-category="award">
               <p class="date">2024</p>
               1st Prize, Low-Altitude Economy Flight Management Challenge Creative Competition <span class="inst">Meituan Inc.</span>
             </div>
 
-            <div class="list-item award" data-category="award">
+          <div class="list-item misc" data-category="misc">
+                <p class="date">2023</p>
+                Excellent Graduate <span class="inst">Hunan Province</span>
+              </div>
+
+          <div class="list-item misc" data-category="misc">
+                <p class="date">2021</p>
+                National Scholarship <span class="inst">Ministry of Education of the People’s Republic of China</span>
+              </div>
+
+          <div class="list-item misc" data-category="misc">
+                <p class="date">2021</p>
+                China Aerospace Science and Technology Corporation Scholarship <span class="inst">CASC</span>
+              </div>
+
+          <div class="list-item misc" data-category="misc">
+                <p class="date">2021</p>
+                Press Publicity Advanced Individual <span class="inst">National University of Defense Technology</span>
+              </div>
+
+          <div class="list-item award" data-category="award">
               <p class="date">2021</p>
               Meritorious Winner, Mathematical Contest in Modeling
             </div>
 
-            <div class="list-item award" data-category="award">
+          <div class="list-item award" data-category="award">
               <p class="date">2021</p>
               2nd Prize, 2021 National RoboMaster University Championship
             </div>
 
-            <div class="list-item award" data-category="award">
+          <div class="list-item award" data-category="award">
               <p class="date">2021</p>
               1st Prize, Hunan Provincial College Students' Physics Competition
             </div>
 
-            <div class="list-item award" data-category="award">
+          <div class="list-item misc" data-category="misc">
+                <p class="date">2020</p>
+                National Encouragement Scholarship <span class="inst">Ministry of Education of the People’s Republic of China</span>
+              </div>
+
+          <div class="list-item misc" data-category="misc">
+                <p class="date">2020</p>
+                School Model Student of Academic Records <span class="inst">National University of Defense Technology</span>
+              </div>
+
+          <div class="list-item award" data-category="award">
               <p class="date">2020</p>
               2nd Prize, National College Student Mathematics Competition – PLA Competition Area
             </div>
 
-            <div class="list-item award" data-category="award">
+          <div class="list-item award" data-category="award">
               <p class="date">2020</p>
               2nd Prize, "Times Cup" Hunan Provincial College Students' Intelligent Automobile Competition
             </div>
@@ -579,7 +575,7 @@
       $('#filters').on( 'click', 'button', function() {
         var filterValue = $( this ).attr('data-filter');
         localStorage.setItem('filterValue', filterValue);
-        $grid.isotope({ filter: filterValue });
+        update_isotope();
       });
 
       // Change is-checked class on buttons.
@@ -594,10 +590,16 @@
       function update_isotope() {
         // Retrieve cached button click.
         var defaultFilterValue = localStorage.getItem('filterValue');
-        if (defaultFilterValue == null || defaultFilterValue === ".highlight") {
+        if (defaultFilterValue === ".talk") defaultFilterValue = ".experience";
+        if (defaultFilterValue === ".misc" || defaultFilterValue === ".award") defaultFilterValue = ".misc, .award";
+        if (![".publication", ".experience", ".misc, .award", ".hobby"].includes(defaultFilterValue)) {
           defaultFilterValue = ".publication"
         }
-        $grid.isotope({ filter: defaultFilterValue });
+        $grid.isotope({ filter: function() {
+          return $(this).is(defaultFilterValue) && !$(this).parents('#main-highlights, #more-highlights').filter(function() {
+            return window.getComputedStyle(this).display === 'none';
+          }).length;
+        } });
         var buttons = document.getElementsByClassName("button");
         for (var currButton of buttons) {
           if (currButton.getAttribute('data-filter') == defaultFilterValue) {
@@ -635,6 +637,8 @@
       }
 
       update_isotope();
+      window.addEventListener('load', update_isotope);
+      if (document.fonts) document.fonts.ready.then(update_isotope);
 
     </script>
   </body>
