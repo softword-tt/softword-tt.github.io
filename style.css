@@ -578,7 +578,6 @@ h3 a:hover {
   width: auto;
   float: none;
 }
-.publication h3, .experience h3 { font-weight: 600; }
 .publication p.project-summary {
   color: #555;
   margin: 0.35em 0;
@@ -644,5 +643,3 @@ h3 a:hover {
   .publication .thumbnail { flex-basis: 100px; width: 100px; }
   .publication .thumbnail img, .publication .thumbnail video { height: 75px; }
 }
-
-#intro-text strong { font-weight: 600; }
